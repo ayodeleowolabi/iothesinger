@@ -14,7 +14,7 @@ export const pressPhotos = [
 export const STATS = [
   { num: "420K+", accent: true, label: "Spotify streams" },
   { num: "600+", accent: true, label: "Tickets sold" },
-  { num: "3", accent: false, label: "Countries\nUS · UK · Spain · Portugal" },
+  { num: "", accent: false, label: "Countries\nUS · UK · Spain · Portugal" },
 ];
 
 export const PRESS = [
@@ -29,10 +29,10 @@ export const PRESS = [
     href: "https://earmilk.com/2024/11/04/iothesingers-tomorrow-is-the-anthem-we-all-need-today/",
   },
   
- {
-  quote: "At minute 2:09, the musical base explodes between raspy guitars and a rhythm that rises like a wave pure rock empowerment.",
-  source: "Pop Punkers Mexico · October 2024",
-  href: "https://www.poppunkers.com.mx/2024/10/iothesinger-tomorrow.html?m=1",
+{
+  quote: "She finds the core of every song she sings. The clarity of her tone and her message arrive fully voiced on her original composition Freedom. Her work defines the way she and her generation pivot between sonic history and emotional intent. The outcome is Ayo singing the Truth.",
+  source: "Jason Moran · Artistic Director, Kennedy Center Jazz (2011–2025)",
+  href: "",
 },
 ];
 export const MEDIA = [

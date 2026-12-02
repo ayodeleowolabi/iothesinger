@@ -251,22 +251,51 @@ export default function EPKPage() {
           </div>
         </div>
 
-
-        {/* ── LIVE PERFORMANCE VIDEOS ── */}
-        <section style={{ width: "100%", padding: "4rem 2rem", boxSizing: "border-box", borderBottom: "0.5px solid var(--epk-rule)" }}>
-          <p className="epk-font-display" style={{ fontSize: "clamp(2rem, 4vw, 5rem)", lineHeight: 0.9, color: "var(--epk-accent)", textAlign: "center", letterSpacing: "-0.02em", margin: "0 0 3rem" }}>
-            Live Performance Videos
-          </p>
-          <div className="epk-video-grid" style={{ display: "grid", gridTemplateColumns: "repeat(2, minmax(280px, 420px))", justifyContent: "center", gap: "3rem", maxWidth: "1000px", margin: "0 auto" }}>
+        {/* ── FEATURED VIDEOS (horizontal) ── */}
+        <section style={{ width: "100%", padding: "4rem 2rem 0", boxSizing: "border-box" }}>
+          <div
+            className="epk-hvideo-grid"
+            style={{
+              display: "grid",
+              gridTemplateColumns: "repeat(2, minmax(0, 1fr))",
+              gap: "2rem",
+              maxWidth: "1200px",
+              margin: "0 auto",
+            }}
+          >
             {[
-              { title: "\u201cI Got a Ticket & Covers\u201d", location: "Adams Morgan Porchfest · Washington DC · 2026", src: "https://customer-bhx35sxtf94ncmdm.cloudflarestream.com/154c01d9c35239191ac227878658f584/iframe?poster=https%3A%2F%2Fcustomer-bhx35sxtf94ncmdm.cloudflarestream.com%2F154c01d9c35239191ac227878658f584%2Fthumbnails%2Fthumbnail.jpg%3Ftime%3D%26height%3D600" },
-              { title: "\u201cTomorrow\u201d", location: "Songbyrd DC · 2026", src: "https://customer-bhx35sxtf94ncmdm.cloudflarestream.com/718213477ee3be05bb2069d1ff0f0b46/iframe?poster=https%3A%2F%2Fcustomer-bhx35sxtf94ncmdm.cloudflarestream.com%2F718213477ee3be05bb2069d1ff0f0b46%2Fthumbnails%2Fthumbnail.jpg%3Ftime%3D%26height%3D600" },
-              { title: "Stand", location: "WUSA · Washington DC · 2024", src: "https://www.youtube.com/embed/Y69wyJ209DE?start=166" },
-              { title: "\u201cIt\u2019s Too Much\u201d", location: "Washington DC · 2026", src: "https://customer-bhx35sxtf94ncmdm.cloudflarestream.com/6edea4301a0c51cf1b30096456616d59/iframe?poster=https%3A%2F%2Fcustomer-bhx35sxtf94ncmdm.cloudflarestream.com%2F6edea4301a0c51cf1b30096456616d59%2Fthumbnails%2Fthumbnail.jpg%3Ftime%3D%26height%3D600" },
+                            {
+                title: "Live at Songbyrd",
+                location: "Songbyrd DC · April 2026",
+                src: "https://customer-bhx35sxtf94ncmdm.cloudflarestream.com/bbc25c82abcc5bb288ad1abc57745ed6/iframe?poster=https%3A%2F%2Fcustomer-bhx35sxtf94ncmdm.cloudflarestream.com%2Fbbc25c82abcc5bb288ad1abc57745ed6%2Fthumbnails%2Fthumbnail.jpg%3Ftime%3D%26height%3D600",
+              },
+               {
+                title: "TV Interview & Performance",
+                location: "Official Music Video · 2024",
+                src: "https://www.youtube.com/embed/Y69wyJ209DE?start=200" 
+              },
+              {
+                title: "\u201cTomorrow\u201d",
+                location: "Official Music Video · 2024",
+                 src: "https://www.youtube.com/embed/KEOMLJTqgtg?start=53&rel=0&modestbranding=1",
+              },
+                           {
+                title: "Duo Example Performance",
+                location: "New York City · April 2026",
+                src:"https://customer-bhx35sxtf94ncmdm.cloudflarestream.com/1b62cee3fef368f84538874919d265e7/iframe?poster=https%3A%2F%2Fcustomer-bhx35sxtf94ncmdm.cloudflarestream.com%2F1b62cee3fef368f84538874919d265e7%2Fthumbnails%2Fthumbnail.jpg%3Ftime%3D%26height%3D600"
+
+              }
             ].map((video) => (
-              <div key={video.title} style={{ border: "0.5px solid var(--epk-rule)", background: "#0c0b09" }}>
-                <div style={{ position: "relative", paddingTop: "177.77%" }}>
-                  <iframe src={video.src} loading="lazy" style={{ border: "none", position: "absolute", inset: 0, width: "100%", height: "100%" }} allow="accelerometer; gyroscope; autoplay; encrypted-media; picture-in-picture" allowFullScreen title={video.title} />
+              <div key={video.src} style={{ border: "0.5px solid var(--epk-rule)", background: "#0c0b09" }}>
+                <div style={{ position: "relative", paddingTop: "56.25%" }}>
+                  <iframe
+                    src={video.src}
+                    loading="lazy"
+                    style={{ border: "none", position: "absolute", inset: 0, width: "100%", height: "100%" }}
+                    allow="accelerometer; gyroscope; autoplay; encrypted-media; picture-in-picture"
+                    allowFullScreen
+                    title={video.title}
+                  />
                 </div>
                 <div style={{ padding: "0.75rem 1rem", borderTop: "0.5px solid var(--epk-rule)" }}>
                   <p style={{ fontFamily: "'Cormorant Garamond', serif", fontSize: 15, color: "var(--epk-paper)", margin: 0, fontStyle: "italic" }}>{video.title}</p>
@@ -280,7 +309,7 @@ export default function EPKPage() {
         {/* ── STATS + PRESS ── */}
         <div className="epk-cta-section" style={{ margin: "3rem 2rem 0", borderBottom: "0.5px solid var(--epk-rule)" }}>
           <div className="epk-stats-press-grid" style={{ display: "grid", gridTemplateColumns: "1fr 1fr", alignItems: "start" }}>
-            <div className="epk-stats-col" style={{ borderRight: "0.5px solid var(--epk-rule)", padding: "2rem" }}>
+  <div className="epk-stats-col" style={{ borderRight: "0.5px solid var(--epk-rule)", padding: "2rem", textAlign: "center" }}>
               {STATS.map((s) => (
                 <div key={s.label} className="epk-stat-block">
                   <p className="epk-font-display" style={{ fontSize: "2.5rem", color: "var(--epk-paper)", lineHeight: 1, margin: 0 }}>
@@ -305,15 +334,38 @@ export default function EPKPage() {
             </div>
           </div>
         </div>
+               {/* ── LIVE PERFORMANCE VIDEOS ── */}
+        <section style={{ width: "100%", padding: "4rem 2rem", boxSizing: "border-box", borderBottom: "0.5px solid var(--epk-rule)" }}>
+          <p className="epk-font-display" style={{ fontSize: "clamp(2rem, 4vw, 5rem)", lineHeight: 0.9, color: "var(--epk-accent)", textAlign: "center", letterSpacing: "-0.02em", margin: "0 0 3rem" }}>
+            Live Performance Videos
+          </p>
+          <div className="epk-video-grid" style={{ display: "grid", gridTemplateColumns: "repeat(3, minmax(0, 340px))", justifyContent: "center", gap: "2rem", maxWidth: "1100px", margin: "0 auto" }}>
+            {[
+              { title: "\u201cI Got a Ticket & Covers\u201d", location: "Adams Morgan Porchfest · Washington DC · 2026", src: "https://customer-bhx35sxtf94ncmdm.cloudflarestream.com/154c01d9c35239191ac227878658f584/iframe?poster=https%3A%2F%2Fcustomer-bhx35sxtf94ncmdm.cloudflarestream.com%2F154c01d9c35239191ac227878658f584%2Fthumbnails%2Fthumbnail.jpg%3Ftime%3D%26height%3D600" },
+              { title: "\u201cThe Hard Way\u201d", location: "Written by Joy Oladokun · Songbyrd DC · 2026", src: "https://www.youtube.com/embed/-ccjTF3lIng" },
+              { title: "Life is a Journey - Solo Performance", location: "Washington DC · 2026", src: "https://customer-bhx35sxtf94ncmdm.cloudflarestream.com/bc5258ba6bb5f01c2022eead17d980cc/iframe?poster=https%3A%2F%2Fcustomer-bhx35sxtf94ncmdm.cloudflarestream.com%2Fbc5258ba6bb5f01c2022eead17d980cc%2Fthumbnails%2Fthumbnail.jpg%3Ftime%3D%26height%3D600" },
+            ].map((video) => (
+              <div key={video.title} style={{ border: "0.5px solid var(--epk-rule)", background: "#0c0b09" }}>
+                <div style={{ position: "relative", paddingTop: "177.77%" }}>
+                  <iframe src={video.src} loading="lazy" style={{ border: "none", position: "absolute", inset: 0, width: "100%", height: "100%" }} allow="accelerometer; gyroscope; autoplay; encrypted-media; picture-in-picture" allowFullScreen title={video.title} />
+                </div>
+                <div style={{ padding: "0.75rem 1rem", borderTop: "0.5px solid var(--epk-rule)" }}>
+                  <p style={{ fontFamily: "'Cormorant Garamond', serif", fontSize: 15, color: "var(--epk-paper)", margin: 0, fontStyle: "italic" }}>{video.title}</p>
+                  <p style={{ fontSize: 10, letterSpacing: "0.1em", textTransform: "uppercase", color: "var(--epk-dim)", margin: "5px 0 0", fontFamily: "'Josefin Sans', sans-serif" }}>{video.location}</p>
+                </div>
+              </div>
+            ))}
+          </div>
+        </section>
+
 
         {/* ── BIO ── */}
         <div className="epk-section">
           <p className="epk-font-display" style={{ fontSize: "clamp(2rem, 4vw, 5rem)", lineHeight: 0.9, color: "var(--epk-accent)", textAlign: "center", letterSpacing: "-0.02em", margin: "0 0 2rem" }}>About</p>
           <div style={{ fontSize: 14, color: "rgba(240,236,228,0.7)", textAlign: "center", lineHeight: 1.9, maxWidth: 900, margin: "0 auto", fontFamily: "'Josefin Sans', sans-serif" }}>
-            <p>Some artists write about the world. IO writes about surviving it.</p>
+            <p>I've chosen to transmute pain into music that gives way to joy, resilience and community," says singer-songwriter IO</p>
             <p style={{ marginTop: "0.9rem" }}>
-              The DC-based, Nigerian-American artist Howard University alumna, top-8 finalist on BET&apos;s Sunday Best, and three-time Kennedy Center performer including the prestigious Betty Carter Jazz Ahead residency. She arrives in 2026 with her debut full-length{" "}
-              <em style={{ fontFamily: "'Cormorant Garamond', serif", fontSize: "1.05em" }}>Severed</em>: a record about what it costs to leave the life you were handed, the grief of losing a faith that was your whole world, and the terrifying, necessary work of building yourself back from nothing.
+A Nigerian-American born in Georgia and raised in Macon, she found her deep, powerful voice in Southern churches, went on to lead worship in DC and made the Top 8 on BET's Sunday Best. But when she was assaulted, her childhood pastor told her it was her fault. Her 2026 debut album, Severed, is about walking away from the institutions that caused her harm. The sound comes from the music she loves: Coldplay, James Taylor, '70s rock and Americana, with a bit of soul and lots of harmony. Her live show draws on her time as a worship leader. "I know how to read a room and take an audience where they need to go," she says. After she sang at the Washington Monument in October 2026, a 61-year-old who had been assaulted at 13 told her it was the first time they'd felt something in them heal. A Howard University jazz graduate and three-time Kennedy Center performer, IO came home to DC in February 2026 after two years in Sevilla, Spain. She has since headlined in New York and DC, and has been featured in Washington City Paper and EARMILK.              <em style={{ fontFamily: "'Cormorant Garamond', serif", fontSize: "1.05em" }}>Severed</em>: a record about what it costs to leave the life you were handed, the grief of losing a faith that was your whole world, and the terrifying, necessary work of building yourself back from nothing.
             </p>
             <p style={{ marginTop: "0.9rem" }}>
               Severed, her debut album is rooted in the era of classic rock, from the folk tradition that makes a room go quiet to the bombastic glam rock that makes it erupt. Her voice is technically ferocious and always in service of the song. Before this record, IO opened for Grammy winner Paquito D&apos;Rivera at the Ubeda Jazz Festival in Spain, sold 530+ tickets across 7 shows, and has been featured in the Washington City Paper, EARMILK, and the Spanish press.
@@ -388,20 +440,6 @@ export default function EPKPage() {
             <Link href="https://www.youtube.com/@iothesinger." target="_blank" className="epk-btn-secondary" style={{ fontSize: 10 }}>
               YouTube
             </Link>
-          </div>
-        </div>
-
-        {/* ── SHOWS ── */}
-        <div className="epk-section">
-          <div className="epk-shows-grid" style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "2rem" }}>
-            {/* <div>
-              <SectionLabel>Upcoming — Spain 2026</SectionLabel>
-              {UPCOMING.map((s) => <ShowRow key={s.venue} venue={s.venue} loc={s.loc} tag={s.tag} />)}
-            </div> */}
-            <div>
-              <SectionLabel>Selected credits</SectionLabel>
-              {CREDITS.map((s) => <ShowRow key={s.venue + s.tag} venue={s.venue} loc={s.loc} tag={s.tag} />)}
-            </div>
           </div>
         </div>
 
