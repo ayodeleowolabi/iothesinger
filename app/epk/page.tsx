@@ -265,17 +265,17 @@ export default function EPKPage() {
           >
             {[
                             {
-                title: "Live at Songbyrd",
+                title: "IO headline show featuring original song: beautifully broken",
                 location: "Songbyrd DC · April 2026",
                 src: "https://customer-bhx35sxtf94ncmdm.cloudflarestream.com/bbc25c82abcc5bb288ad1abc57745ed6/iframe?poster=https%3A%2F%2Fcustomer-bhx35sxtf94ncmdm.cloudflarestream.com%2Fbbc25c82abcc5bb288ad1abc57745ed6%2Fthumbnails%2Fthumbnail.jpg%3Ftime%3D%26height%3D600",
               },
                {
-                title: "TV Interview & Performance",
-                location: "Official Music Video · 2024",
-                src: "https://www.youtube.com/embed/Y69wyJ209DE?start=200" 
+                title: "original song: tell me why",
+                location: "Washington DC · 2026",
+                src: "https://youtube.com/embed/rNBueaMpeIY?si=qLlwHISs2-E93K6a" 
               },
               {
-                title: "\u201cTomorrow\u201d",
+                title: "original song: tomorrow",
                 location: "Official Music Video · 2024",
                  src: "https://www.youtube.com/embed/KEOMLJTqgtg?start=53&rel=0&modestbranding=1",
               },
